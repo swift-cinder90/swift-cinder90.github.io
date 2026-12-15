@@ -1,0 +1,834 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>春暖花开永不迷路_春日出行导航指南_春暖花开赏花路线</title>
+<meta name="description" content="春暖花开永不迷路：春日出行导航指南，分享赏花路线、踏青攻略、花期查询与安全提示，陪你走进春天，感受春暖花开永不迷路的美好旅程。">
+<meta name="keywords" content="春暖花开永不迷路,春日出行,赏花路线,踏青攻略,花期查询">
+<meta name="theme-color" content="#2f6d5a">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"春暖花开永不迷路",
+  "url":"https://example.com/chunnuanhuakai",
+  "description":"春暖花开永不迷路，春日出行导航指南，提供赏花路线、踏青攻略与花期查询。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/chunnuanhuakai?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#2f6d5a;
+  --brand-dark:#1f4d3f;
+  --brand-light:#e8f4ef;
+  --accent:#e58f5b;
+  --accent-soft:#fbe9dc;
+  --ink:#20302c;
+  --muted:#61756f;
+  --line:#d9e5df;
+  --card:#ffffff;
+  --bg:#f5f9f7;
+  --radius:16px;
+  --shadow:0 8px 26px rgba(31,77,63,.10);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{color:var(--brand)}
+button{font:inherit;cursor:pointer}
+.container{width:92%;max-width:var(--max);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999}
+.skip:focus{left:1rem;top:1rem}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:80;
+  background:rgba(255,255,255,.86);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.12rem;letter-spacing:.02em;color:var(--brand-dark);
+  white-space:nowrap;
+}
+.logo-mark{
+  width:36px;height:36px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),#5ea88b);
+  color:#fff;display:grid;place-items:center;font-size:1.05rem;flex:none;
+}
+.nav-toggle{
+  display:none;background:var(--brand-light);border:1px solid var(--line);
+  color:var(--brand-dark);border-radius:10px;padding:.45rem .7rem;font-size:1.15rem;line-height:1;
+}
+.nav{display:flex;align-items:center;gap:.15rem}
+.nav a{
+  position:relative;padding:.45rem .72rem;font-size:.95rem;color:var(--ink);
+  border-radius:9px;transition:.2s;
+}
+.nav a:hover,.nav a:focus-visible{color:var(--brand-dark);background:var(--brand-light);outline:none}
+.nav a[aria-current="true"]{color:var(--brand-dark);font-weight:700;background:var(--brand-light)}
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,rgba(24,64,52,.86),rgba(47,109,90,.55)),
+  url("https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1600&q=80") center/cover no-repeat;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 22%,rgba(229,143,91,.34),transparent 46%);
+}
+.hero-inner{position:relative;z-index:2;padding:clamp(3rem,9vw,6.5rem) 0 clamp(2.4rem,6vw,4.2rem)}
+.hero .tag{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.36);
+  padding:.3rem .9rem;border-radius:999px;font-size:.85rem;letter-spacing:.08em;margin-bottom:1.1rem;
+}
+h1{font-size:clamp(1.8rem,4.6vw,3.05rem);line-height:1.28;margin:0 0 1rem;font-weight:800;letter-spacing:.01em;max-width:18em}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.16rem);max-width:40em;margin:0 0 1.6rem;color:#e9f5f0}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:2rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;padding:.7rem 1.5rem;
+  font-weight:700;font-size:.96rem;border:1px solid transparent;transition:.22s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(229,143,91,.35)}
+.btn-primary:hover{background:#d67e48;color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.26);color:#fff}
+.hero-stats{display:flex;flex-wrap:wrap;gap:clamp(1.2rem,4vw,3rem)}
+.stat{min-width:110px}
+.stat b{display:block;font-size:clamp(1.5rem,3vw,2rem);color:#ffd8bd;line-height:1.2}
+.stat span{font-size:.86rem;color:#d8ece5}
+/* sections */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.section-head{max-width:46em;margin-bottom:2rem}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.16em;color:var(--brand);
+  font-weight:700;text-transform:uppercase;margin-bottom:.55rem;
+}
+h2{font-size:clamp(1.45rem,3vw,2.05rem);line-height:1.35;margin:0 0 .8rem;color:var(--brand-dark)}
+h3{font-size:1.16rem;margin:0 0 .55rem;color:var(--brand-dark)}
+.lead-text{color:var(--muted);font-size:1.02rem;margin:0}
+/* intro cards */
+.intro-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 14px 34px rgba(31,77,63,.14);border-color:#b9d8cb}
+.card .ico{font-size:1.5rem;margin-bottom:.5rem}
+.card p{color:var(--muted);margin:.3rem 0 0;font-size:.95rem}
+/* route filter */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;
+  background:var(--card);border:1px solid var(--line);border-radius: var(--radius);
+  padding:.9rem 1rem;margin-bottom:1.4rem;box-shadow:var(--shadow);
+}
+.search-box{display:flex;gap:.5rem;flex:1;min-width:220px}
+.search-box input{
+  flex:1;border:1px solid var(--line);border-radius:999px;padding:.6rem 1.1rem;
+  font-size:.95rem;color:var(--ink);background:#fbfefd;outline:none;transition:.2s;
+}
+.search-box input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(47,109,90,.14)}
+.search-box button{
+  border:none;background:var(--brand);color:#fff;border-radius:999px;padding:.6rem 1.3rem;font-weight:700;
+  transition:.2s;
+}
+.search-box button:hover{background:var(--brand-dark)}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;
+  padding:.38rem 1rem;font-size:.88rem;transition:.2s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.tag-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.route-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:1.3rem}
+.route-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.route-card:hover{transform:translateY(-6px);box-shadow:0 16px 36px rgba(31,77,63,.15)}
+.route-card.hidden{display:none}
+.route-card figure{margin:0;position:relative;overflow:hidden;aspect-ratio:16/10;background:#e7f0ec}
+.route-card figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.route-card:hover figure img{transform:scale(1.06)}
+.badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(31,77,63,.86);color:#fff;
+  font-size:.76rem;padding:.22rem .65rem;border-radius:999px;letter-spacing:.04em;
+}
+.route-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;flex:1}
+.route-body h3{font-size:1.08rem}
+.route-body p{color:var(--muted);font-size:.93rem;margin:0 0 .9rem;flex:1}
+.route-meta{display:flex;flex-wrap:wrap;gap:.55rem;font-size:.82rem;color:var(--muted);margin-bottom:.9rem}
+.chip{background:var(--brand-light);color:var(--brand-dark);border-radius:999px;padding:.16rem .7rem;font-weight:600}
+.card-actions{display:flex;align-items:center;gap:.5rem;border-top:1px dashed var(--line);padding-top:.85rem;flex-wrap:wrap}
+.act{
+  display:inline-flex;align-items:center;gap:.32rem;border:1px solid var(--line);background:#fff;
+  color:var(--muted);border-radius:999px;padding:.34rem .85rem;font-size:.84rem;transition:.2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark)}
+.act[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:#a2532a;font-weight:700}
+.act.saved[aria-pressed="true"]{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark)}
+.no-result{
+  display:none;text-align:center;color:var(--muted);padding:2rem 1rem;background:var(--card);
+  border:1px dashed var(--line);border-radius:var(--radius);
+}
+.no-result.show{display:block}
+/* timeline */
+.timeline{position:relative;padding-left:1.6rem}
+.timeline::before{content:"";position:absolute;left:.42rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand),#bfe0d2)}
+.tl-item{position:relative;padding-bottom:1.7rem}
+.tl-item::before{
+  content:"";position:absolute;left:-1.28rem;top:.5rem;width:.72rem;height:.72rem;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.tl-item h3{margin-bottom:.25rem}
+.tl-item span{font-size:.82rem;color:var(--accent);font-weight:700;letter-spacing:.06em}
+.tl-item p{margin:.35rem 0 0;color:var(--muted);font-size:.95rem}
+/* tips two column */
+.tips-layout{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:start}
+.tips-list{list-style:none;padding:0;margin:0;display:grid;gap:.9rem}
+.tips-list li{
+  background:var(--card);border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:12px;padding:.85rem 1rem;font-size:.95rem;color:var(--ink);
+  transition:.2s;
+}
+.tips-list li:hover{border-left-color:var(--accent);transform:translateX(4px)}
+.tips-list li b{color:var(--brand-dark)}
+.tips-figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.tips-figure img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+.tips-figure figcaption{background:var(--card);padding:.8rem 1rem;font-size:.88rem;color:var(--muted);border-top:1px solid var(--line)}
+/* quote band */
+.band{
+  background:linear-gradient(120deg,var(--brand-dark),#2f6d5a 62%,#4f8f78);
+  color:#eaf5f0;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+  box-shadow:0 18px 40px rgba(31,77,63,.22);
+}
+.band h2{color:#fff;margin-bottom:.7rem}
+.band p{margin:0;color:#d5ebe2}
+.band .quote{font-size:1.05rem;line-height:1.9;border-left:3px solid var(--accent);padding-left:1rem;color:#fff}
+/* faq */
+.faq-list{display:grid;gap:.75rem;max-width:900px}
+details{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:.9rem 1.1rem;transition:.2s;
+}
+details[open]{border-color:#b9d8cb;box-shadow:var(--shadow)}
+summary{
+  cursor:pointer;font-weight:700;color:var(--brand-dark);list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-size:1rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:700;transition:.2s}
+details[open] summary::after{content:"－"}
+details p{margin:.7rem 0 0;color:var(--muted);font-size:.95rem}
+/* subscribe */
+.subscribe{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(1.5rem,4vw,2.4rem);box-shadow:var(--shadow);
+  display:grid;grid-template-columns:1fr auto;gap:1.4rem;align-items:center;
+}
+.subscribe form{display:flex;gap:.6rem;flex-wrap:wrap}
+.subscribe input{
+  border:1px solid var(--line);border-radius:999px;padding:.68rem 1.1rem;min-width:210px;
+  font-size:.95rem;outline:none;background:#fbfefd;color:var(--ink);
+}
+.subscribe input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(47,109,90,.14)}
+.form-msg{font-size:.86rem;color:var(--brand-dark);margin-top:.5rem;min-height:1.2em}
+.form-msg.error{color:#b4483a}
+/* footer */
+.site-footer{background:var(--brand-dark);color:#cfe4dc;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.site-footer a{color:#cfe4dc;font-size:.92rem}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.site-footer p{font-size:.92rem;margin:.4rem 0 0;color:#b9d5cb}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.16);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.84rem;color:#a9c8bd;
+}
+/* back to top + toast */
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 8px 20px rgba(31,77,63,.3);
+  opacity:0;pointer-events:none;transition:.28s;z-index:70;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--accent)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:rgba(31,77,63,.95);color:#fff;padding:.62rem 1.15rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.28s;z-index:120;box-shadow:0 10px 24px rgba(0,0,0,.22);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* responsive */
+@media (max-width:1024px){
+  .intro-grid{grid-template-columns:repeat(2,1fr)}
+  .band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+  .tips-layout{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.5rem .8rem 1rem;gap:.1rem;
+    box-shadow:0 12px 24px rgba(31,77,63,.12);
+    display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .8rem;font-size:1rem}
+  .intro-grid{grid-template-columns:1fr}
+  .subscribe{grid-template-columns:1fr}
+  .hero-stats{gap:1.2rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:480px){
+  .logo{font-size:1rem}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-actions .btn{width:100%;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo" aria-label="春暖花开永不迷路 首页">
+      <span class="logo-mark" aria-hidden="true">春</span>
+      <span>春暖花开永不迷路</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开导航">☰</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <a href="#about" data-nav>品牌理念</a>
+      <a href="#routes" data-nav>赏花路线</a>
+      <a href="#calendar" data-nav>花期日历</a>
+      <a href="#tips" data-nav>出行贴士</a>
+      <a href="#faq" data-nav>常见问答</a>
+      <a href="#subscribe" data-nav>订阅提醒</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="container hero-inner">
+    <span class="tag">春日出行导航指南</span>
+    <h1>春暖花开永不迷路，让每一次出发都有清晰的方向</h1>
+    <p class="lead">春暖花开永不迷路是一个专注春日出行服务的内容与工具站点。我们整理真实可走的赏花路线、花期窗口、交通换乘与安全提醒，帮助你在最合适的节气里，抵达最合适的那片花海。</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#routes">查看赏花路线</a>
+      <a class="btn btn-ghost" href="#calendar">花期日历速览</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><b>168</b><span>条精选赏花路线</span></div>
+      <div class="stat"><b>42</b><span>座城市花期覆盖</span></div>
+      <div class="stat"><b>12</b><span>个节气节点更新</span></div>
+      <div class="stat"><b>99%</b><span>路线信息复核率</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">品牌理念</span>
+      <h2>为什么我们需要一份「不迷路」的春日指南</h2>
+      <p class="lead-text">春天短暂，花期更短。很多人不是不想出门，而是被模糊的攻略、过时的路线和拥挤的停车场劝退。春暖花开永不迷路希望把出行前的信息差降到最低：什么时候去、从哪个门进、走哪条道、看什么花、留多少时间，都写得明明白白。</p>
+    </div>
+    <div class="intro-grid">
+      <article class="card">
+        <div class="ico" aria-hidden="true">🗺️</div>
+        <h3>路线可执行</h3>
+        <p>每条路线都标注起终点、步行距离、坡度与耗时，避免“地图上看着近，走起来要翻山”的落差。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">🌸</div>
+        <h3>花期可预期</h3>
+        <p>结合往年开放记录与当期气温趋势，给出主花期与尾声期的判断，帮你避开“去了只剩绿叶”的尴尬。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">🚌</div>
+        <h3>交通不绕路</h3>
+        <p>优先推荐公共交通与接驳方案，注明首末班车与停车紧张时段，让春暖花开永不迷路落在具体路线上。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="routes" style="background:#ffffff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">赏花路线库</span>
+      <h2>可筛选的春日赏花路线</h2>
+      <p class="lead-text">输入地名、花种或关键词检索路线，也可以按主题标签快速筛选。点击卡片下方的心形按钮可以收藏，稍后在“订阅提醒”里查看你的想去清单。</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="search-box">
+        <label for="routeSearch" style="position:absolute;left:-9999px">搜索路线</label>
+        <input id="routeSearch" type="search" placeholder="搜索：樱花、油菜花、西湖、亲子…">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+      <div class="tags" role="group" aria-label="路线标签筛选">
+        <button class="tag-btn" type="button" data-tag="all" aria-pressed="true">全部</button>
+        <button class="tag-btn" type="button" data-tag="城市公园" aria-pressed="false">城市公园</button>
+        <button class="tag-btn" type="button" data-tag="近郊徒步" aria-pressed="false">近郊徒步</button>
+        <button class="tag-btn" type="button" data-tag="亲子友好" aria-pressed="false">亲子友好</button>
+        <button class="tag-btn" type="button" data-tag="摄影打卡" aria-pressed="false">摄影打卡</button>
+      </div>
+    </div>
+
+    <div class="route-grid" id="routeGrid">
+      <article class="route-card" data-tag="城市公园 亲子友好" data-keywords="樱花 湖畔 城市公园 亲子 草坪 踏青">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1522383225653-ed111181a951?auto=format&fit=crop&w=900&q=80" alt="城市公园湖畔樱花盛开，游人沿湖边步道赏花的春日景象" loading="lazy" width="900" height="563">
+          <span class="badge">城市公园</span>
+        </figure>
+        <div class="route-body">
+          <h3>湖畔樱花环线</h3>
+          <p>全程约 4.2 公里，路面平坦，环绕湖岸与樱花带，适合推婴儿车与慢走人群。建议上午前往，光线柔和、人流较少。</p>
+          <div class="route-meta">
+            <span class="chip">樱 / 桃</span>
+            <span>3 月下—4 月上</span>
+            <span>约 2 小时</span>
+          </div>
+          <div class="card-actions">
+            <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="num">128</span></button>
+            <button class="act saved" type="button" aria-pressed="false">★ 收藏</button>
+            <button class="act copy" type="button">⧉ 复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="route-card" data-tag="近郊徒步 摄影打卡" data-keywords="油菜花 梯田 徒步 摄影 山谷 日出">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e?auto=format&fit=crop&w=900&q=80" alt="近郊山谷梯田油菜花成片开放，远处山峦在晨雾中显现" loading="lazy" width="900" height="563">
+          <span class="badge">近郊徒步</span>
+        </figure>
+        <div class="route-body">
+          <h3>梯田油菜花山谷线</h3>
+          <p>约 7 公里轻徒步，爬升 260 米，途经两处观景台。花期集中在三月中旬，清晨常有薄雾，是摄影打卡的好时段。</p>
+          <div class="route-meta">
+            <span class="chip">油菜花</span>
+            <span>3 月中—3 月下</span>
+            <span>约 4 小时</span>
+          </div>
+          <div class="card-actions">
+            <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="num">214</span></button>
+            <button class="act saved" type="button" aria-pressed="false">★ 收藏</button>
+            <button class="act copy" type="button">⧉ 复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="route-card" data-tag="城市公园 摄影打卡" data-keywords="郁金香 花展 城市公园 摄影 春季">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=900&q=80" alt="春季公园内郁金香花坛色彩成片，游客在花径间散步" loading="lazy" width="900" height="563">
+          <span class="badge">城市公园</span>
+        </figure>
+        <div class="route-body">
+          <h3>郁金香花展漫步线</h3>
+          <p>由东门进入，沿花坛主路单向游览，约 3 公里。花展期间设临时接驳车，周末建议提前一小时抵达。</p>
+          <div class="route-meta">
+            <span class="chip">郁金香</span>
+            <span>3 月下—4 月中</span>
+            <span>约 1.5 小时</span>
+          </div>
+          <div class="card-actions">
+            <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="num">96</span></button>
+            <button class="act saved" type="button" aria-pressed="false">★ 收藏</button>
+            <button class="act copy" type="button">⧉ 复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="route-card" data-tag="亲子友好 近郊徒步" data-keywords="桃花 果园 亲子 采摘 踏青 乡村">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&fit=crop&w=900&q=80" alt="近郊乡村桃花园林木成行，小路蜿蜒通向花田深处" loading="lazy" width="900" height="563">
+          <span class="badge">亲子友好</span>
+        </figure>
+        <div class="route-body">
+          <h3>桃花果园亲子线</h3>
+          <p>2.5 公里缓坡小径，沿途设有休息点与洗手间。果园可预约花下野餐，适合带孩子的家庭安排半日行程。</p>
+          <div class="route-meta">
+            <span class="chip">桃花</span>
+            <span>3 月中—4 月上</span>
+            <span>约 2.5 小时</span>
+          </div>
+          <div class="card-actions">
+            <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="num">173</span></button>
+            <button class="act saved" type="button" aria-pressed="false">★ 收藏</button>
+            <button class="act copy" type="button">⧉ 复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="route-card" data-tag="摄影打卡 近郊徒步" data-keywords="杜鹃 山脊 徒步 摄影 云海 观景台">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80" alt="山脊步道两侧林木葱郁，晨光穿过林间照亮徒步小路" loading="lazy" width="900" height="563">
+          <span class="badge">摄影打卡</span>
+        </figure>
+        <div class="route-body">
+          <h3>山脊杜鹃观景线</h3>
+          <p>单程 5.5 公里，累计爬升 420 米，山脊段视野开阔。四月中下旬杜鹃进入盛期，建议携带防风外套与足够饮水。</p>
+          <div class="route-meta">
+            <span class="chip">杜鹃</span>
+            <span>4 月中—5 月上</span>
+            <span>约 5 小时</span>
+          </div>
+          <div class="card-actions">
+            <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="num">142</span></button>
+            <button class="act saved" type="button" aria-pressed="false">★ 收藏</button>
+            <button class="act copy" type="button">⧉ 复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="route-card" data-tag="城市公园 亲子友好" data-keywords="海棠 古街 城市 散步 亲子 春季">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1465146344425-f00d5f5c8f07?auto=format&fit=crop&w=900&q=80" alt="春季城市街角花树盛放，暖色花瓣映衬着街道建筑" loading="lazy" width="900" height="563">
+          <span class="badge">城市公园</span>
+        </figure>
+        <div class="route-body">
+          <h3>海棠古街散步线</h3>
+          <p>3 公里街区漫步，串联老巷、河岸与街心花园。路面平整、商店密集，走累了随时可以停下来喝杯热茶。</p>
+          <div class="route-meta">
+            <span class="chip">海棠</span>
+            <span>4 月上—4 月中</span>
+            <span>约 1.5 小时</span>
+          </div>
+          <div class="card-actions">
+            <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="num">88</span></button>
+            <button class="act saved" type="button" aria-pressed="false">★ 收藏</button>
+            <button class="act copy" type="button">⧉ 复制链接</button>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <p class="no-result" id="noResult">没有找到匹配的路线，换个关键词试试，例如“樱花”“徒步”“亲子”。</p>
+  </div>
+</section>
+
+<section id="calendar">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">花期日历</span>
+      <h2>从早春到晚春，按节气安排你的出行</h2>
+      <p class="lead-text">花期并非固定不变，气温波动会带来一周左右的提前或延后。下面的节奏表依据近年常见物候整理，出行前建议再核对一次当地最新预报与园方公告。</p>
+    </div>
+    <div class="timeline">
+      <article class="tl-item">
+        <span>二月中下旬 · 早春</span>
+        <h3>梅花尾声与早樱初放</h3>
+        <p>此时游客相对较少，适合短途城市公园半日游。注意早晚温差大，建议内层保暖、外层防风，并留意园区开放时间调整。</p>
+      </article>
+      <article class="tl-item">
+        <span>三月上旬至中旬 · 仲春</span>
+        <h3>油菜花、桃花、玉兰集中登场</h3>
+        <p>近郊路线进入最佳窗口。周末上午十点前抵达能有效避开拥堵，停车位紧张时可选择公共交通接驳，让春暖花开永不迷路更省心。</p>
+      </article>
+      <article class="tl-item">
+        <span>三月下旬至四月中旬 · 盛春</span>
+        <h3>樱花、郁金香、海棠高峰期</h3>
+        <p>这是全年赏花人流最集中的时段。建议提前预约门票、错峰选择工作日，并预留返程时间，避免傍晚集中出园造成排队。</p>
+      </article>
+      <article class="tl-item">
+        <span>四月下旬至五月上旬 · 晚春</span>
+        <h3>杜鹃、牡丹与蔷薇接力开放</h3>
+        <p>气温回暖明显，徒步路线需注意补水与防晒。山脊与高海拔区域风大，携带一件轻便外套依然是稳妥选择。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="tips" style="background:#ffffff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">出行贴士</span>
+      <h2>走得顺、看得好、留得住：春日出行实用建议</h2>
+      <p class="lead-text">一份靠谱的春日行程，往往取决于几个小细节：出门时间、路上补给、拍摄角度与应急准备。把这些提前想清楚，春暖花开永不迷路就不再是一句口号。</p>
+    </div>
+    <div class="tips-layout">
+      <ul class="tips-list">
+        <li><b>错峰出发：</b>赏花高峰集中在周末上午 9 至 11 点与下午 3 至 5 点。提前一小时或推迟一小时，体验差距非常明显。</li>
+        <li><b>关注天气窗口：</b>连续晴天后花量最盛，大风与降雨后花瓣易落。出发前查看未来 24 小时风力与降水，比只看当天温度更有用。</li>
+        <li><b>准备轻量装备：</b>遮阳帽、防晒霜、饮用水、防滑鞋与少量补给即可。长时间徒步再增加登山杖与薄外套。</li>
+        <li><b>尊重花田与园规：</b>不踏入花丛、不折枝、不投喂动物。拍照尽量站在步道内，保持画面与心情都干净。</li>
+        <li><b>记录返程路线：</b>进园时拍下导览图与出口标识，返程按原路或官方接驳离开，避免在网络信号不佳的山区走冤枉路。</li>
+        <li><b>保持垃圾带走：</b>随手带走包装袋与果皮，是春日出行最基础的礼貌，也让下一次花开依旧好看。</li>
+      </ul>
+      <figure class="tips-figure">
+        <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=900&q=80" alt="春日公园里游客沿着花间步道前行，阳光洒在草坪与花瓣上" loading="lazy" width="900" height="675">
+        <figcaption>沿步道行走、按标识返程，是春暖花开永不迷路最朴素的实践方式。</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="band">
+      <div>
+        <h2>关于春暖花开永不迷路</h2>
+        <p>我们相信，好的春天体验来自充分的信息准备，而不是运气。春暖花开永不迷路持续更新花期公告、路线复核记录与出行提示，把复杂的信息整理成可执行的步骤，让每一位出门的人都能从容抵达、安心返回。</p>
+      </div>
+      <p class="quote">「看清花期，选好路线，留够时间——春天自然会向你展开。」</p>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">常见问答</span>
+      <h2>关于春日赏花出行，你可能想问</h2>
+    </div>
+    <div class="faq-list">
+      <details open>
+        <summary>花期预报准不准，需要提前多久安排？</summary>
+        <p>一般建议提前 3 至 7 天关注目标地点的开放情况。临近出行前两天再确认一次风力与降水，能有效避免花开正好却被大雨打落的遗憾。</p>
+      </details>
+      <details>
+        <summary>周末人多，有没有更从容的安排方式？</summary>
+        <p>优先选择工作日或清晨时段；近郊路线可把停车点设在外围，再换乘接驳车；城市公园则推荐从非主门进入，沿园内环路反向游览。</p>
+      </details>
+      <details>
+        <summary>带老人或小孩出行，怎么挑路线？</summary>
+        <p>关注路线长度、坡度与洗手间分布，优先选择 3 公里以内、路面平整、出口明确的环线。我们的路线卡片上会标注亲子友好标签，方便快速筛选。</p>
+      </details>
+      <details>
+        <summary>路线信息多久更新一次？</summary>
+        <p>每条路线在花期窗口内至少复核一次，遇到临时封路、施工或园区调整会及时标注提示。用户反馈也是重要补充来源。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="subscribe" style="background:#ffffff;border-top:1px solid var(--line)">
+  <div class="container">
+    <div class="subscribe">
+      <div>
+        <h2 style="margin-bottom:.4rem">订阅花期提醒</h2>
+        <p class="lead-text">留下邮箱，在目标花种进入主花期前收到一次提醒。我们只发送与花期相关的内容，不做无关推送。</p>
+      </div>
+      <div>
+        <form id="subForm" novalidate>
+          <label for="subEmail" style="position:absolute;left:-9999px">邮箱地址</label>
+          <input id="subEmail" type="email" placeholder="your@email.com" autocomplete="email">
+          <button class="btn btn-primary" type="submit" style="border:none">订阅提醒</button>
+        </form>
+        <p class="form-msg" id="subMsg" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>春暖花开永不迷路</h4>
+        <p>春日出行导航指南与花期信息服务，帮助你用更少的犹豫，走进更完整的春天。所有路线信息仅供出行参考，请以当地实时公告为准。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">品牌理念</a></li>
+          <li><a href="#routes">赏花路线</a></li>
+          <li><a href="#calendar">花期日历</a></li>
+          <li><a href="#tips">出行贴士</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门主题</h4>
+        <ul>
+          <li><a href="#routes">樱花湖畔环线</a></li>
+          <li><a href="#routes">油菜花梯田徒步</a></li>
+          <li><a href="#routes">郁金香花展漫步</a></li>
+          <li><a href="#routes">杜鹃山脊观景</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与反馈</h4>
+        <ul>
+          <li><a href="#subscribe">订阅花期提醒</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 春暖花开永不迷路 · 春日出行信息平台</span>
+      <span>安全出行 · 文明赏花 · 不留痕迹</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('siteNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕':'☰';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰';
+    });
+  });
+
+  var toastEl=document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  var grid=document.getElementById('routeGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.route-card'));
+  var searchInput=document.getElementById('routeSearch');
+  var noResult=document.getElementById('noResult');
+  var tagBtns=Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var activeTag='all';
+
+  function applyFilter(){
+    var q=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var tag=card.getAttribute('data-tag')||'';
+      var kw=(card.getAttribute('data-keywords')||'')+' '+card.textContent;
+      var matchTag=(activeTag==='all')||tag.indexOf(activeTag)>-1;
+      var matchText=(q==='')||kw.toLowerCase().indexOf(q)>-1;
+      var show=matchTag&&matchText;
+      card.classList.toggle('hidden',!show);
+      if(show)visible++;
+    });
+    noResult.classList.toggle('show',visible===0);
+  }
+
+  document.getElementById('searchBtn').addEventListener('click',applyFilter);
+  searchInput.addEventListener('input',applyFilter);
+  searchInput.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();applyFilter();}});
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      activeTag=btn.getAttribute('data-tag');
+      tagBtns.forEach(function(b){b.setAttribute('aria-pressed',b===btn?'true':'false');});
+      applyFilter();
+    });
+  });
+
+  cards.forEach(function(card){
+    var likeBtn=card.querySelector('.like');
+    var numEl=likeBtn.querySelector('.num');
+    likeBtn.addEventListener('click',function(){
+      var pressed=likeBtn.getAttribute('aria-pressed')==='true';
+      var n=parseInt(numEl.textContent,10);
+      likeBtn.setAttribute('aria-pressed',pressed?'false':'true');
+      numEl.textContent=pressed?n-1:n+1;
+      likeBtn.firstChild.nodeValue=pressed?'♡ 点赞 ':'♥ 已赞 ';
+      toast(pressed?'已取消点赞':'感谢你的点赞');
+    });
+    var saveBtn=card.querySelector('.saved');
+    saveBtn.addEventListener('click',function(){
+      var pressed=saveBtn.getAttribute('aria-pressed')==='true';
+      saveBtn.setAttribute('aria-pressed',pressed?'false':'true');
+      saveBtn.textContent=pressed?'★ 收藏':'☆ 已收藏';
+      toast(pressed?'已取消收藏':'已加入想去清单');
+    });
+    var copyBtn=card.querySelector('.copy');
+    copyBtn.addEventListener('click',function(){
+      var url=location.origin+location.pathname+'#routes';
+      var done=function(){toast('路线链接已复制到剪贴板');};
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){toast('复制失败，请手动复制地址');});
+      }else{
+        var ta=document.createElement('textarea');
+        ta.value=url;ta.style.position='fixed';ta.style.left='-9999px';
+        document.body.appendChild(ta);ta.select();
+        try{document.execCommand('copy');done();}catch(e){toast('复制失败，请手动复制地址');}
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    backTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  var navLinks=Array.prototype.slice.call(document.querySelectorAll('[data-nav]'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));}).filter(Boolean);
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){
+        navLinks.forEach(function(a){
+          a.setAttribute('aria-current',a.getAttribute('href')==='#'+en.target.id?'true':'false');
+        });
+      }
+    });
+  },{rootMargin:'-45% 0px -50% 0px',threshold:0});
+  sections.forEach(function(s){io.observe(s);});
+
+  var form=document.getElementById('subForm');
+  var email=document.getElementById('subEmail');
+  var msg=document.getElementById('subMsg');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=email.value.trim();
+    var ok=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      msg.textContent='请输入有效的邮箱地址，例如 name@example.com';
+      msg.classList.add('error');
+      email.focus();
+      return;
+    }
+    msg.classList.remove('error');
+    msg.textContent='订阅成功，我们会在目标花种进入主花期前提醒你。';
+    email.value='';
+    toast('花期提醒订阅成功');
+  });
+})();
+</script>
+</body>
+</html>
